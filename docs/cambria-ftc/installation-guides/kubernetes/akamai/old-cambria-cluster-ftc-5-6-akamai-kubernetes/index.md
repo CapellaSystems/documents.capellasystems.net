@@ -482,7 +482,9 @@ lke525068-759150-5d7b909a0000 Ready <none> 20m v1.34.0
 This will show details about the LKE cluster in its current state. This dashboard can be used to view and manage
 the LKE cluster from a graphical point of view.
 
+{/*
 ![Screenshot](01_screenshot.png)
+*/}
 
 #### 3.1.4. Default Storage Class
 Set the storage class linode-block-storage as the default storage class:
@@ -729,11 +731,15 @@ https://``<server>``:8161
 
 2. In a web browser, enter the above url. This should trigger an "Unsafe" page similar to the one below:
 
+{/*
 ![Screenshot](02_screenshot.png)
+*/}
 
 3. Click on Advanced and Proceed to [ EXTERNAL IP ] (unsafe). This will show the login page.
 
+{/*
 ![Screenshot](03_screenshot.png)
+*/}
 
 4. Log in using the credentials created in the Helm values yaml file (See cambriaClusterWebUIUser)
 
