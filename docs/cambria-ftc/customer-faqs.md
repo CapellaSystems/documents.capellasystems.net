@@ -59,6 +59,27 @@ Similar behavior applies to other preference sources such as error handling and 
 </details>
 
 <details>
+<summary><strong>Diagnostics</strong></summary>
+
+**Q:** How do I collect diagnostic logs for a failed job?
+
+**A:** Right-click the failed job, select **Diagnostics**, and then choose **Requeue with Diagnostics**.
+
+Once the job finishes, locate the diagnostic logs in the appropriate folder:
+
+**Cambria FTC:**
+
+`C:\Users\Public\Documents\Capella\Cambria\Logs\Diagnostics`
+
+**Cambria Cluster:**
+
+`C:\Users\Public\Documents\Capella\CambriaCluster\Logs\Diagnostics`
+
+Match the Job ID in the Details panel of the requeued job to the diagnostic filename and send the corresponding log files to support@capellasystems.net.
+
+</details>
+
+<details>
 <summary><strong>Filters</strong></summary>
 
 **Q:** What is the difference between adding filters in the Source tab versus the Transcoding settings, and what happens if I use both?  
